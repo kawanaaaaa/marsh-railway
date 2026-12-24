@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>真手電鉄 公式サイト</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+      margin: 0;
+      background: #f5f7f8;
+      color: #222;
+      line-height: 1.7;
+    }
+    header {
+      background: #1b5e20;
+      color: #fff;
+      padding: 24px 16px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 1.6rem; }
+    header p { margin: 6px 0 0; font-size: 0.9rem; opacity: 0.9; }
+    main {
+      max-width: 800px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+    section {
+      background: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      border-left: 4px solid #1b5e20;
+      padding-left: 10px;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #666;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>真手電鉄（Marsh Railway）</h1>
+    <p>公式サイトへようこそ</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>お知らせ</h2>
+      <p>・公式サイトを公開しました。</p>
+    </section>
+
+    <section>
+      <h2>路線・車両案内</h2>
+      <p>ここに路線図や運行案内、車両紹介などを記載できます。</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 真手電鉄
+  </footer>
+</body>
+</html>
