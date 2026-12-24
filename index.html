@@ -3,47 +3,64 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>真手電鉄株式会社 公式サイト | MARSH RAILWAY</title>
+<title>真手電鉄株式会社 公式サイト | MARSH RAILWAY CO., LTD.</title>
 <style>
-:root{--p:#005b52;--pd:#003e38;--bg:#f0f4f4;--c:#fff;--b:#d8e2e2}
+:root{--p:#005b52;--pd:#003e38;--a:#00a896;--bg:#f0f4f4;--c:#fff;--b:#d8e2e2;--navy:#0d2124}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:sans-serif;background:var(--bg);color:#222;line-height:1.6}
+body{font-family:"Hiragino Kaku Gothic ProN","Meiryo",sans-serif;background:var(--bg);color:#222;line-height:1.65}
+.top-bar{background:#081618;color:#b2dfdb;font-size:.76rem;padding:5px 16px;display:flex;justify-content:space-between;flex-wrap:wrap}
 header{background:linear-gradient(135deg,#003b36,#00665c,#00897b);color:#fff;padding:28px 16px;text-align:center;border-bottom:4px solid #00bfa5}
+header h1{font-size:1.75rem;letter-spacing:.08em;margin:6px 0}
 .btns{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:16px}
-.btn{padding:9px 18px;border-radius:99px;text-decoration:none;color:#fff;font-weight:bold;font-size:.85rem}
-nav{background:#0d2124;display:flex;justify-content:center;flex-wrap:wrap;position:sticky;top:0;z-index:99}
-nav a{color:#fff;text-decoration:none;padding:9px 12px;font-size:.84rem;font-weight:bold}
+.btn{padding:9px 20px;border-radius:99px;text-decoration:none;color:#fff;font-weight:bold;font-size:.85rem}
+nav{background:var(--navy);display:flex;justify-content:center;flex-wrap:wrap;position:sticky;top:0;z-index:99;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+nav a{color:#fff;text-decoration:none;padding:10px 13px;font-size:.84rem;font-weight:bold}
 nav a:hover{background:var(--p)}
-.wrap{max-width:1040px;margin:20px auto;padding:0 14px}
-section{background:var(--c);border:1px solid var(--b);border-radius:8px;padding:20px;margin-bottom:20px}
-h2{font-size:1.2rem;border-left:5px solid var(--p);padding-left:10px;margin-bottom:14px}
-.op{border:1px solid #b2dfdb;background:#f4fbfa;border-radius:6px;padding:14px}
-.op.warn{border-color:#ffe082;background:#fffdf5}
-.op.stop{border-color:#ef9a9a;background:#fff6f6}
-.badge{background:#00897b;color:#fff;padding:4px 10px;border-radius:4px;font-size:.82rem;font-weight:bold;margin-right:8px}
+.wrap{max-width:1080px;margin:22px auto;padding:0 16px}
+section{background:var(--c);border:1px solid var(--b);border-radius:8px;padding:24px;margin-bottom:22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+h2{font-size:1.25rem;border-left:5px solid var(--p);padding-left:12px;margin-bottom:16px;color:#111}
+h3{font-size:1.05rem;color:var(--pd);margin:14px 0 8px}
+.op{border:1px solid #b2dfdb;background:#f4fbfa;border-radius:6px;padding:16px}
+.op.warn{border-color:#ffe082;background:#fffdf5}.op.stop{border-color:#ef9a9a;background:#fff6f6}
+.badge{background:#00897b;color:#fff;padding:4px 12px;border-radius:4px;font-size:.82rem;font-weight:bold;margin-right:8px}
 .warn .badge{background:#0288d1}.stop .badge{background:#d32f2f}
-.lgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px;margin-top:12px}
-.litem{background:#fff;border:1px solid var(--b);border-left:4px solid var(--p);padding:6px 10px;display:flex;justify-content:space-between;font-size:.85rem}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-top:12px}
+.litem{background:#fff;border:1px solid var(--b);border-left:4px solid var(--p);padding:7px 11px;display:flex;justify-content:space-between;font-size:.85rem}
 .tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
-.tbtn{padding:6px 12px;border:1px solid var(--p);background:#fff;color:var(--p);border-radius:5px;font-weight:bold;cursor:pointer;font-size:.84rem}
+.tbtn{padding:7px 14px;border:1px solid var(--p);background:#fff;color:var(--p);border-radius:5px;font-weight:bold;cursor:pointer;font-size:.84rem}
 .tbtn.on{background:var(--p);color:#fff}
 table{width:100%;border-collapse:collapse;font-size:.84rem}
-th,td{border-bottom:1px solid #e2e8e8;padding:7px;text-align:center}
+th,td{border-bottom:1px solid #e2e8e8;padding:8px;text-align:center}
 th{background:#232b2e;color:#fff}
-.tcard{border:1px solid var(--b);border-radius:6px;padding:14px;margin-bottom:12px;background:#fafcfc}
-.tcard img{width:100%;max-height:220px;object-fit:cover;border-radius:5px;margin:8px 0}
-.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
-.ccard{border:1px solid var(--b);border-top:3px solid var(--p);padding:10px;border-radius:5px;font-size:.84rem}
-input,select,button.act{padding:6px 9px;border:1px solid #cbd5e1;border-radius:4px;font-size:.84rem;margin:4px 4px 0 0}
+.corp-tbl th{background:#eef4f4;color:#222;width:24%;text-align:left;border:1px solid var(--b)}
+.corp-tbl td{text-align:left;border:1px solid var(--b);background:#fff}
+.fin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:12px 0}
+.fin-card{background:#f7fafa;border:1px solid var(--b);border-top:4px solid var(--p);padding:12px;border-radius:6px;text-align:center}
+.fin-card .num{font-size:1.25rem;font-weight:bold;color:var(--pd);margin-top:4px}
+.doc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.doc-card{border:1px solid var(--b);border-radius:6px;padding:14px;background:#fafcfc;display:flex;flex-direction:column;justify-content:space-between}
+.doc-tag{display:inline-block;background:#e0f2f1;color:var(--pd);font-size:.74rem;font-weight:bold;padding:2px 8px;border-radius:3px;margin-bottom:6px}
+.doc-btn{margin-top:10px;padding:7px 12px;background:var(--p);color:#fff;border:none;border-radius:4px;font-size:.82rem;font-weight:bold;cursor:pointer;text-align:center}
+.tcard{border:1px solid var(--b);border-radius:6px;padding:15px;margin-bottom:12px;background:#fafcfc}
+.tcard img{width:100%;max-height:230px;object-fit:cover;border-radius:5px;margin:8px 0}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.ccard{border:1px solid var(--b);border-top:3px solid var(--p);padding:11px;border-radius:5px;font-size:.84rem;background:#fafcfc}
+input,select,button.act{padding:7px 10px;border:1px solid #cbd5e1;border-radius:4px;font-size:.84rem;margin:4px 4px 0 0}
 button.act{background:var(--p);color:#fff;border:none;font-weight:bold;cursor:pointer}
-footer{background:#0d2124;color:#cfd8dc;text-align:center;padding:18px;font-size:.8rem}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:200;align-items:center;justify-content:center;padding:16px}
+.modal-box{background:#fff;max-width:680px;width:100%;max-height:85vh;overflow-y:auto;border-radius:8px;padding:22px;border-top:5px solid var(--p)}
+footer{background:var(--navy);color:#cfd8dc;text-align:center;padding:22px 16px;font-size:.8rem;border-top:4px solid var(--p)}
 </style>
 </head>
 <body>
+<div class="top-bar">
+  <span>真手電鉄株式会社 コーポレートサイト（MARSH RAILWAY CO., LTD.）</span>
+  <span>安全報告書・IR資料・旅客営業規則公開中</span>
+</div>
 <header>
-  <small style="color:#80cbc4;letter-spacing:.18em">MARSH RAILWAY CO., LTD.</small>
-  <h1 style="margin:6px 0">真手電鉄株式会社 公式サイト</h1>
-  <p style="font-size:.88rem;color:#e0f2f1">真手県内の主要都市と地域の暮らしを結ぶ総合鉄道ネットワーク</p>
+  <small style="color:#80cbc4;letter-spacing:.2em;font-weight:bold">MARSH RAILWAY CO., LTD.</small>
+  <h1>真手電鉄株式会社 公式サイト</h1>
+  <p style="font-size:.9rem;color:#e0f2f1">真手県内の主要都市と地域の暮らしを結び、安全・正確・快適な鉄道輸送を提供する総合鉄道ネットワーク</p>
   <div class="btns">
     <a href="https://www.roblox.com/share?code=224fbe2b597fa24cbcad1996d55192c4&type=ExperienceDetails&stamp=1798075517594" target="_blank" rel="noopener noreferrer" class="btn" style="background:#00897b">Roblox「ましゅの集まり場」で乗る</a>
     <a href="https://discord.gg/mkwRWsxZCy" target="_blank" rel="noopener noreferrer" class="btn" style="background:#5865F2">公式Discordサーバー</a>
@@ -51,34 +68,34 @@ footer{background:#0d2124;color:#cfd8dc;text-align:center;padding:18px;font-size
   </div>
 </header>
 <nav>
-  <a href="#op">運行情報</a><a href="#line">路線・停車駅</a><a href="#fare">運賃検索</a><a href="#train">車両図鑑</a><a href="#city">沿線自治体</a><a href="#sns">公式SNS</a>
+  <a href="#op">運行情報</a><a href="#line">路線・停車駅</a><a href="#dia">標準時刻表</a><a href="#fare">運賃検索</a><a href="#train">車両図鑑</a><a href="#ir">IR・公式資料</a><a href="#company">会社概要・自治体</a>
 </nav>
 <div class="wrap">
   <section id="op">
-    <h2>運行情報・お知らせ</h2>
+    <h2>列車運行情報・指令所発表（京王風リアルタイムボード）</h2>
     <div id="opBox" class="op">
-      <span id="opBg" class="badge">平常運転</span><strong id="opTt">【平常運転】全線平常通り運転しています。</strong>
-      <p id="opDs" style="font-size:.85rem;margin-top:6px">真手線・大泉線・真手支線・磯上線はダイヤ通り運行しています。</p>
-      <p id="busInfo" style="display:none;margin-top:8px;padding:8px;background:#fff8e1;border-left:4px solid #ffb300;font-size:.82rem">【バス連絡・振替案内】遅延・運転見合わせに伴い、並行バス路線への連絡案内を実施しております。</p>
+      <span id="opBg" class="badge">平常運転</span><strong id="opTt">【平常運転】真手線・大泉線・真手支線・磯上線は平常通り運転しています。</strong>
+      <p id="opDs" style="font-size:.85rem;margin-top:6px">現在、各線ともダイヤ通り運行しております。お気をつけてお出かけください。</p>
+      <p id="busInfo" style="display:none;margin-top:8px;padding:9px;background:#fff8e1;border-left:4px solid #ffb300;font-size:.83rem"><strong>【バス連絡・振替案内】</strong> 遅延・運転見合わせに伴い、並行・接続する路線バス各系統への連絡案内を実施しております。</p>
       <div class="lgrid">
-        <div class="litem"><span>真手線</span><b id="sm" style="color:#00897b">平常運転</b></div>
-        <div class="litem"><span>大泉線</span><b id="so" style="color:#00897b">平常運転</b></div>
-        <div class="litem"><span>真手支線</span><b id="sb" style="color:#00897b">平常運転</b></div>
-        <div class="litem"><span>磯上線</span><b id="si" style="color:#00897b">平常運転</b></div>
+        <div class="litem"><span>真手線（真手〜上池）</span><b id="sm" style="color:#00897b">平常運転</b></div>
+        <div class="litem"><span>大泉線（増田〜大泉）</span><b id="so" style="color:#00897b">平常運転</b></div>
+        <div class="litem"><span>真手支線（真手〜高田）</span><b id="sb" style="color:#00897b">平常運転</b></div>
+        <div class="litem"><span>磯上線（磯本〜上住）</span><b id="si" style="color:#00897b">平常運転</b></div>
       </div>
     </div>
-    <div style="text-align:right;margin-top:8px"><button onclick="devP.style.display=devP.style.display==='block'?'none':'block'" style="font-size:.78rem;padding:4px 10px;background:#fff;border:1px solid #ccc;border-radius:4px;cursor:pointer">管理者用：運行情報を編集</button></div>
-    <div id="devP" style="display:none;margin-top:8px;padding:10px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px">
+    <div style="text-align:right;margin-top:8px"><button onclick="devP.style.display=devP.style.display==='block'?'none':'block'" style="font-size:.78rem;padding:5px 11px;background:#fff;border:1px solid #ccc;border-radius:4px;cursor:pointer">管理者用：運行情報を編集</button></div>
+    <div id="devP" style="display:none;margin-top:8px;padding:12px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px">
       <input type="password" id="pw" placeholder="管理者パスワード">
-      <select id="tg"><option value="all">全線</option><option value="m">真手線</option><option value="o">大泉線</option><option value="b">真手支線</option><option value="i">磯上線</option></select>
-      <select id="lv"><option value="ok">平常運転</option><option value="warn">気象警戒・遅延</option><option value="stop">運転見合わせ</option></select>
-      <input type="text" id="ms" placeholder="詳細メッセージ" style="width:220px">
-      <button class="act" onclick="updOp()">反映</button>
+      <select id="tg"><option value="all">全線対象</option><option value="m">真手線</option><option value="o">大泉線</option><option value="b">真手支線</option><option value="i">磯上線</option></select>
+      <select id="lv"><option value="ok">平常運転</option><option value="warn">気象警戒・速度規制（大雪・大雨）</option><option value="stop">運転見合わせ（線路浸水・障害）</option></select>
+      <input type="text" id="ms" placeholder="指令詳細コメント" style="width:230px">
+      <button class="act" onclick="updOp()">指令反映</button>
     </div>
   </section>
 
   <section id="line">
-    <h2>路線・停車駅案内（全4路線・延べ60駅）</h2>
+    <h2>路線・停車駅案内（全4路線・全57駅／延べ60駅）</h2>
     <div class="tabs">
       <button class="tbtn on" onclick="sw('m',this)">真手線 (01〜37)</button>
       <button class="tbtn" onclick="sw('o',this)">大泉線 (01〜10)</button>
@@ -88,57 +105,121 @@ footer{background:#0d2124;color:#cfd8dc;text-align:center;padding:18px;font-size
     <div style="overflow-x:auto"><table id="stTbl"></table></div>
   </section>
 
+  <section id="dia">
+    <h2>主要駅 標準時刻表（真手線 日中パターンダイヤ）</h2>
+    <div style="overflow-x:auto">
+      <table>
+        <thead><tr><th>種別</th><th>真手発</th><th>大山発</th><th>磯本発</th><th>増田発</th><th>大塚発</th><th>相越発</th><th>上池着</th></tr></thead>
+        <tbody>
+          <tr><td><b>特急</b></td><td>毎時00分</td><td>毎時04分</td><td>毎時12分</td><td>通過</td><td>毎時24分</td><td>毎時36分</td><td>毎時50分</td></tr>
+          <tr><td><b>普通</b></td><td>毎時03分</td><td>毎時08分</td><td>毎時19分</td><td>毎時24分</td><td>毎時40分</td><td>毎時59分</td><td>翌時22分</td></tr>
+          <tr><td><b>急行</b></td><td>毎時15分</td><td>毎時19分</td><td>毎時28分</td><td>毎時32分</td><td>毎時43分</td><td>毎時57分</td><td>翌時13分</td></tr>
+          <tr><td><b>快速</b></td><td>毎時30分</td><td>毎時35分</td><td>毎時44分</td><td>毎時48分</td><td>毎時59分</td><td>翌時14分</td><td>翌時31分</td></tr>
+          <tr><td><b>準急</b></td><td>毎時45分</td><td>毎時50分</td><td>毎時59分</td><td>翌時04分</td><td>翌時17分</td><td>翌時33分</td><td>翌時52分</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
   <section id="fare">
-    <h2>真手線 運賃・種別検索（初乗り170円〜）</h2>
+    <h2>真手線 運賃・直通種別クイック検索（初乗り170円〜）</h2>
     <select id="f1"></select> ～ <select id="f2"></select>
-    <div id="fRes" style="margin-top:10px;padding:10px;background:#f4f8f8;border-left:4px solid var(--p);font-size:.9rem"></div>
+    <div id="fRes" style="margin-top:10px;padding:12px;background:#f4f8f8;border-left:4px solid var(--p);font-size:.9rem"></div>
   </section>
 
   <section id="train">
-    <h2>車両図鑑</h2>
+    <h2>車両図鑑（保有車両一覧）</h2>
     <div class="tcard">
       <strong>7000系 2500番台</strong>（フラッグシップ・優等〜臨時運用）
       <img src="train_7000.png" alt="7000系2500番台" onerror="this.src='image_ewZ-dp.png';this.onerror=function(){this.style.display='none'}">
-      <p style="font-size:.85rem">ブラックフェイスと水色ライン・エメラルドグリーン帯の最新鋭主力車両。</p>
+      <p style="font-size:.85rem">ブラックフェイスと水色ライン・エメラルドグリーン帯の最新鋭主力車両。特急・急行は併結運転、普通〜快速は単編成を中心に運用。</p>
     </div>
     <div class="tcard">
       <strong>6500系</strong>（通勤・近郊型・VVVFインバータ制御）
       <img src="train_6500.png" alt="6500系" onerror="this.src='image_tq_cWJ.png';this.onerror=function(){this.style.display='none'}">
-      <p style="font-size:.85rem">白基調車体に傾斜前面と大型連続窓を備えた主力通勤車両。</p>
+      <p style="font-size:.85rem">白基調車体に傾斜前面と大型連続窓を備えた主力通勤車両。VVVFインバータ制御を採用し、急行・快速・準急・普通で活躍。</p>
     </div>
     <div class="tcard" style="margin-bottom:0">
       <strong>5000系（左）・6000系（右）</strong>（標準幹線・汎用車両）
       <img src="train_5000_6000.png" alt="左5000系・右6000系" onerror="this.src='image_6nQU0B.png';this.onerror=function(){this.style.display='none'}">
-      <p style="font-size:.85rem">青・エメラルドグリーン帯の5000系（左）と、切妻前面の汎用型6000系（右）。</p>
+      <p style="font-size:.85rem">青・エメラルドグリーン帯の標準幹線車両「5000系」（左）と、切妻前面・青帯の汎用車両「6000系」（右）。</p>
     </div>
   </section>
 
-  <section id="city">
-    <h2>真手県 沿線自治体（全8市町）・会社概要</h2>
+  <!-- 公式資料・IRライブラリー -->
+  <section id="ir">
+    <h2>IR情報・安全報告書・公式資料ライブラリー</h2>
+    <p style="font-size:.88rem;margin-bottom:12px">真手電鉄の財務ハイライト、安全管理体制、旅客営業規則などの公式資料を公開しています。</p>
+    <div class="fin-grid">
+      <div class="fin-card"><small>資本金</small><div class="num">1億0,000万円</div></div>
+      <div class="fin-card"><small>総資産</small><div class="num">10億0,000万円</div></div>
+      <div class="fin-card"><small>負債総額</small><div class="num">9億0,000万円</div></div>
+      <div class="fin-card"><small>営業損益動向</small><div class="num" style="font-size:1.05rem;padding-top:4px">黒字転換直前（改善基調）</div></div>
+    </div>
+    <div class="doc-grid">
+      <div class="doc-card">
+        <div><span class="doc-tag">決算・財務資料</span><h4>2026年度 決算短信・財務ハイライト</h4><p style="font-size:.82rem;color:#555;margin-top:4px">資本金1億円・総資産10億円のバランスシート概要と黒字化に向けた輸送改善計画。</p></div>
+        <button class="doc-btn" onclick="openDoc('fin')">資料を閲覧する</button>
+      </div>
+      <div class="doc-card">
+        <div><span class="doc-tag">安全・運行管理</span><h4>鉄道安全報告書 2026</h4><p style="font-size:.82rem;color:#555;margin-top:4px">東真手車両基地の保守体制、大泉線の地上信号機保安設備、異常気象時バス振替規程。</p></div>
+        <button class="doc-btn" onclick="openDoc('safe')">資料を閲覧する</button>
+      </div>
+      <div class="doc-card">
+        <div><span class="doc-tag">営業・約款</span><h4>旅客営業規則・運賃制度要覧</h4><p style="font-size:.82rem;color:#555;margin-top:4px">初乗り170円からの距離・駅数区間制運賃および全種別（特急含む）特別料金不要規定。</p></div>
+        <button class="doc-btn" onclick="openDoc('rule')">資料を閲覧する</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 会社概要・沿線自治体 -->
+  <section id="company">
+    <h2>会社概要・沿線自治体ネットワーク</h2>
+    <table class="corp-tbl" style="margin-bottom:18px">
+      <tr><th>商号</th><td>真手電鉄株式会社（英文表記：Marsh Railway Co., Ltd.）</td></tr>
+      <tr><th>本社所在地</th><td>真手県真手市中央区真手一丁目1番1号（真手駅隣接ビル）</td></tr>
+      <tr><th>事業内容</th><td>鉄軌道事業（旅客運送）、駅構内施設運営、沿線まちづくり推進事業</td></tr>
+      <tr><th>営業路線</th><td>真手線（37駅）・大泉線（10駅）・真手支線（6駅）・磯上線（7駅）［全4路線・実駅数57駅／延べ60駅］</td></tr>
+      <tr><th>車両・信号設備</th><td>東真手車両基地（真手線・東真手駅隣接）／ 大泉線 地上信号機システム</td></tr>
+      <tr><th>組織・体制</th><td>真手電鉄営業部（社員数6名体制・運転指令室直轄運営）</td></tr>
+      <tr><th>財務状況</th><td>資本金 1億円 ／ 総資産 10億円 ／ 負債 9億円（営業損益は黒字転換目前）</td></tr>
+      <tr><th>展開エリア</th><td>Roblox公式プレース「ましゅの集まり場」</td></tr>
+    </table>
+
+    <h3>真手県 沿線自治体（全8市町）</h3>
     <div class="cgrid">
-      <div class="ccard"><b>真手市中央区</b><br>真手駅・東真手車両基地</div>
-      <div class="ccard"><b>大山市</b><br>大山駅・大山高原エリア</div>
-      <div class="ccard"><b>興沢市</b><br>興沢駅周辺の文教住宅地</div>
-      <div class="ccard"><b>磯本市</b><br>磯本駅・磯上線分岐</div>
-      <div class="ccard"><b>増田市</b><br>増田駅・大泉線分岐</div>
-      <div class="ccard"><b>大泉市</b><br>地上信号機の大泉線終点</div>
-      <div class="ccard"><b>豊原町</b><br>急行停車・豊原駅周辺</div>
-      <div class="ccard"><b>大塚市</b><br>特急停車の中核都市</div>
-    </div>
-    <p style="font-size:.83rem;color:#555;margin-top:12px">商号：真手電鉄株式会社 ／ 施設：東真手車両基地・大泉線地上信号設備 ／ 資本金1億円・総資産10億円・負債9億円</p>
-  </section>
-
-  <section id="sns">
-    <h2>公式SNS・ご乗車案内</h2>
-    <p style="font-size:.86rem;margin-bottom:10px">Roblox公式プレース「ましゅの集まり場」で実際にご乗車いただけます。</p>
-    <div class="btns" style="justify-content:flex-start">
-      <a href="https://www.roblox.com/share?code=224fbe2b597fa24cbcad1996d55192c4&type=ExperienceDetails&stamp=1798075517594" target="_blank" rel="noopener noreferrer" class="btn" style="background:#00897b">プレースを開く</a>
-      <a href="https://discord.gg/mkwRWsxZCy" target="_blank" rel="noopener noreferrer" class="btn" style="background:#5865F2">Discordに参加する</a>
-      <a href="https://youtube.com/@kawa_alt?si=VDqslGuBczk_ZXCk" target="_blank" rel="noopener noreferrer" class="btn" style="background:#e60012">YouTubeを見る</a>
+      <div class="ccard"><b>真手市中央区</b><br>真手駅・本社・東真手車両基地</div>
+      <div class="ccard"><b>大山市</b><br>拠点駅「大山駅」・大山高原エリア</div>
+      <div class="ccard"><b>興沢市</b><br>快速停車「興沢駅」周辺の住宅・文教地</div>
+      <div class="ccard"><b>磯本市</b><br>「磯本駅」・磯上線分岐の沿岸結節都市</div>
+      <div class="ccard"><b>増田市</b><br>「増田駅」・大泉線分岐の交通要衝</div>
+      <div class="ccard"><b>大泉市</b><br>地上信号機を備える大泉線の終着都市</div>
+      <div class="ccard"><b>豊原町</b><br>急行停車「豊原駅」を中心に発展する町</div>
+      <div class="ccard"><b>大塚市</b><br>特急停車「大塚駅」を擁する中核都市</div>
     </div>
   </section>
 </div>
-<footer>&copy; 2026 真手電鉄株式会社 (Marsh Railway Co., Ltd.)</footer>
+
+<!-- 公式資料閲覧モーダル -->
+<div id="docModal" class="modal" onclick="if(event.target===this)this.style.display='none'">
+  <div class="modal-box">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+      <h3 id="mTitle" style="margin:0"></h3>
+      <button onclick="docModal.style.display='none'" style="padding:4px 10px;border:1px solid #ccc;background:#fff;border-radius:4px;cursor:pointer">閉じる</button>
+    </div>
+    <div id="mBody" style="font-size:.88rem;line-height:1.75;color:#333"></div>
+  </div>
+</div>
+
+<footer>
+  <p style="margin-bottom:8px">
+    <a href="https://www.roblox.com/share?code=224fbe2b597fa24cbcad1996d55192c4&type=ExperienceDetails&stamp=1798075517594" target="_blank" rel="noopener noreferrer" style="color:#80cbc4;margin:0 8px">Roblox「ましゅの集まり場」</a>
+    <a href="https://discord.gg/mkwRWsxZCy" target="_blank" rel="noopener noreferrer" style="color:#80cbc4;margin:0 8px">公式Discord</a>
+    <a href="https://youtube.com/@kawa_alt?si=VDqslGuBczk_ZXCk" target="_blank" rel="noopener noreferrer" style="color:#80cbc4;margin:0 8px">公式YouTube</a>
+  </p>
+  <p>&copy; 2026 真手電鉄株式会社 (Marsh Railway Co., Ltd.) All Rights Reserved.</p>
+</footer>
+
 <script>
 const L={
   m:{h:["駅番","駅名","特急","急行","快速","準急","普通","備考"],r:[
@@ -174,29 +255,37 @@ sw('m');
 L.m.r.forEach((s,i)=>{f1.add(new Option(s[0]+' '+s[1],i));f2.add(new Option(s[0]+' '+s[1],i))});f2.selectedIndex=16;
 function cf(){
   const a=+f1.value,b=+f2.value,d=Math.abs(a-b);
-  if(!d){fRes.textContent="同一駅です";return}
+  if(!d){fRes.textContent="同一駅が選択されています。";return}
   const p=d>=33?670:d>=26?580:d>=19?490:d>=13?400:d>=8?310:d>=4?230:170;
   const ts=["特急","急行","快速","準急","普通"].filter((_,i)=>L.m.r[a][2+i]&&L.m.r[b][2+i]);
-  fRes.innerHTML=`<b>${L.m.r[a][1]} → ${L.m.r[b][1]}</b>（${d}駅区間）｜ 大人 <b>${p}円</b>（小児 ${Math.ceil(p/20)*10}円）｜ 直通種別：<b>${ts.join('・')}</b>`;
+  fRes.innerHTML=`<b>${L.m.r[a][1]} → ${L.m.r[b][1]}</b>（${d}駅区間）｜ 大人片道 <b>${p}円</b>（小児 ${Math.ceil(p/20)*10}円）｜ 直通種別：<b>${ts.join('・')}</b>`;
 }
 f1.onchange=f2.onchange=cf;cf();
-const H="7a41d80332b0a9b3a7f5e14217347392f2957701081741573026191878671234";
+
+const DOCS={
+  fin:["2026年度 決算短信・財務ハイライト","<p><strong>1. 財政状態の概要</strong><br>当期末における総資産は10億円、負債は9億円、純資産（資本金）は1億円となっております。真手線・上池延伸開業および新型7000系2500番台の導入に伴う設備投資を計画的に進めています。</p><p style='margin-top:8px'><strong>2. 業績見通し</strong><br>営業損益はわずかな営業赤字にとどまっており、増発ダイヤの定着と運賃収入の増加により、次期での黒字転換を確実視しております。</p>"],
+  safe:["鉄道安全報告書 2026","<p><strong>1. 保安設備・車両保守</strong><br>東真手車両基地における定期検査の徹底に加え、大泉線（増田〜大泉間）では真手電鉄唯一の地上信号機方式を採用し、確実な閉そく管理を実施しています。</p><p style='margin-top:8px'><strong>2. 異常気象・輸送障害時の振替輸送</strong><br>大雪・大雨・線路浸水等による遅延・運転見合わせ発生時は、並行・接続する路線バス各系統への連絡および振替輸送を速やかに手配します。</p>"],
+  rule:["旅客営業規則・運賃制度要覧","<p><strong>1. 普通旅客運賃（初乗り170円〜）</strong><br>1〜3駅区間：170円 ／ 4〜7駅区間：230円 ／ 8〜12駅区間：310円 ／ 13〜18駅区間：400円 ／ 19〜25駅区間：490円 ／ 26〜32駅区間：580円 ／ 33〜37駅区間：670円（小児は半額・10円単位切上げ）。</p><p style='margin-top:8px'><strong>2. 列車種別・編成規程</strong><br>特急・急行を含む全種別とも乗車券のみでご利用いただけます（特別料金不要）。優等列車は併結運転、普通〜快速は単編成を中心に運行します。</p>"]
+};
+function openDoc(k){mTitle.textContent=DOCS[k][0];mBody.innerHTML=DOCS[k][1];docModal.style.display="flex"}
+
+const H="cc05be313712fcc809defd4f1e439068293db57dc5c9b94d8df87f26dd4a513a";
 async function sha(s){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
 async function updOp(){
   if(await sha(pw.value)!==H){alert("パスワードが違います");return}
   const c=lv.value,t=tg.value,ks=t==="all"?["m","o","b","i"]:[t];
   ["m","o","b","i"].forEach(k=>{const e=document.getElementById("s"+k);e.textContent="平常運転";e.style.color="#00897b"});
   opBox.className="op "+(c==="ok"?"":c);busInfo.style.display=c==="ok"?"none":"block";
-  if(c==="ok"){opBg.textContent="平常運転";opTt.textContent="【平常運転】全線平常通り運転しています。";opDs.textContent=ms.value||"各線ともダイヤ通り運行しています。"}
+  if(c==="ok"){opBg.textContent="平常運転";opTt.textContent="【平常運転】真手線・大泉線・真手支線・磯上線は平常通り運転しています。";opDs.textContent=ms.value||"現在、各線ともダイヤ通り運行しております。"}
   else{
     const lb=c==="warn"?"気象警戒・遅延":"運転見合わせ",cl=c==="warn"?"#0288d1":"#d32f2f";
     ks.forEach(k=>{const e=document.getElementById("s"+k);e.textContent=lb;e.style.color=cl});
     opBg.textContent=lb;opTt.textContent=`【${lb}】一部区間でダイヤが乱れています。`;
-    opDs.textContent=ms.value||(c==="warn"?"悪天候（大雪・大雨）のため速度を落として運転しております。":"線路浸水のため運転を見合わせています。");
+    opDs.textContent=ms.value||(c==="warn"?"大雪・大雨・強風のため速度を落として運転しております。":"線路浸水のため運転を見合わせています。");
   }
-  localStorage.setItem("mr_op3",JSON.stringify({c:opBox.className,b:opBg.textContent,t:opTt.textContent,d:opDs.textContent,bi:busInfo.style.display,s:["m","o","b","i"].map(k=>[k,document.getElementById("s"+k).textContent,document.getElementById("s"+k).style.color])}));
+  localStorage.setItem("mr_op5",JSON.stringify({c:opBox.className,b:opBg.textContent,t:opTt.textContent,d:opDs.textContent,bi:busInfo.style.display,s:["m","o","b","i"].map(k=>[k,document.getElementById("s"+k).textContent,document.getElementById("s"+k).style.color])}));
 }
-const sv=JSON.parse(localStorage.getItem("mr_op3")||"null");
+const sv=JSON.parse(localStorage.getItem("mr_op5")||"null");
 if(sv){opBox.className=sv.c;opBg.textContent=sv.b;opTt.textContent=sv.t;opDs.textContent=sv.d;busInfo.style.display=sv.bi;sv.s.forEach(([k,t,c])=>{const e=document.getElementById("s"+k);e.textContent=t;e.style.color=c})}
 </script>
 </body>
